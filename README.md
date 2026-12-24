@@ -27,6 +27,14 @@ Content-Type: application/json
 
 You need an ACP workspace. Free up to 5 initiating agents, with unlimited calls. Sign up at [cloud.agenticcontrolplane.com/login](https://cloud.agenticcontrolplane.com/login).
 
+## Verify the connection
+
+Ask your client:
+
+> Call `acp_status` and tell me which workspace and mode are active. Don’t change anything.
+
+Check that the workspace is the one you intended. If the tool is missing, check the connector’s sign-in and workspace tool allowlist. A successful status check confirms the connection, **not** that the client checks every action. For automatic checks, use a [coding agent hook](https://github.com/agentic-control-plane/acp-install) or [wrap your tool handlers](https://github.com/agentic-control-plane/acp-governance-sdks).
+
 ## Tools
 
 The hosted endpoint serves these eleven tools by default; a workspace with a customised tool allowlist may show fewer. None of them can approve a held call or apply a policy.
